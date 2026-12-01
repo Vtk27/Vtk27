@@ -16,9 +16,9 @@ Java · Go · Python · TypeScript · JavaScript · Kafka
 
 #### 🔹 my projects
 
+- [ChatService](https://github.com/Vtk27/ChatService) + [ChatUI](https://github.com/Vtk27/ChatUI) — Ephemeral Chat System in Java(backend) and TypeScript(frontend).
 - [Notification Service](https://github.com/Vtk27/Notification-Service) — Kafka events for order notifications.
 - [Notification Consumer](https://github.com/Vtk27/Notification-consumer) — Event-driven email delivery using SMTP or third-party services.
-- [ChatService](https://github.com/Vtk27/ChatService) + [ChatUI](https://github.com/Vtk27/ChatUI) — Chat projects in Java and TypeScript.
 - [Document-Rag](https://github.com/Vtk27/Document-Rag) — Exploring document retrieval and RAG in Java.
 - [Email Classifier Agent](https://github.com/Vtk27/Email-Classifier-agent) — Email classification experiments in Python.
 - [Design Patterns](https://github.com/Vtk27/Design-Pattern) — Low-level design practice with Shreyansh's Concept and Coding series.
